@@ -1,3 +1,4 @@
+[WHITELIST]
 https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u
 https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv6.m3u
 https://raw.githubusercontent.com/Hawaiine/Oasisic-IPTV/main/output/live.m3u
