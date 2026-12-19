@@ -1,6 +1,7 @@
 [WHITELIST]
+https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u
-https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv6.m3u
+https://raw.githubusercontent.com/yuanzl77/IPTV/main/live.m3u
 https://raw.githubusercontent.com/Hawaiine/Oasisic-IPTV/main/output/live.m3u
 https://raw.githubusercontent.com/Hawaiine/Oasisic-IPTV/main/output/live_sports.m3u
 https://raw.githubusercontent.com/Hawaiine/Oasisic-IPTV/main/output/live_gangtai.m3u
